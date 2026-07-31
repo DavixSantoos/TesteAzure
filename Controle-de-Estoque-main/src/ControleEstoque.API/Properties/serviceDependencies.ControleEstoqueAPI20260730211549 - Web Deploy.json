@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "storage1": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourcegroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.Web/sites/ControleEstoqueAPI20260730211549/providers/Microsoft.ServiceLinker/linkers/StorageConnection_93D71F6BF4, /subscriptions/732be94c-b0c4-4f0e-98ef-a545d668867c/resourcegroups/rg-controle-estoque/providers/Microsoft.Web/sites/ControleEstoqueAPI20260730211549/providers/Microsoft.ServiceLinker/linkers/StorageConnection_D938F94775",
+      "secretStore": "AzureAppSettings",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourcegroups/[parameters('resourceGroupName')]/providers/Microsoft.Storage/storageAccounts/storagecontroledavid",
+      "type": "storage.azure",
+      "connectionId": "StorageConnection"
+    }
+  }
+}
